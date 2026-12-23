@@ -21,3 +21,10 @@ HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corr
 - Cuatro escenarios de simulación.
 - Colisiones con fusión y conservación de momento aproximada.
 - Avance manual e importación JSON validada.
+
+## Novedades v3
+
+- Zoom con rueda, encuadre fijo o seguimiento del centro de masa.
+- Energía cinética instantánea de la simulación (unidades arbitrarias).
+- Creación de cuerpos adaptada al zoom y capturas PNG.
+- Tema claro/oscuro independiente, con preferencia local.
