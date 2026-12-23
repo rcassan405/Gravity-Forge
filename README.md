@@ -32,3 +32,9 @@ HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corr
 ## Versión 4
 
 Inserción de órbitas aproximadamente circulares, energía potencial y momento lineal.
+
+## Versión 5
+
+Análisis de velocidad relativa y escape teórica respecto al cuerpo más masivo.
+
+Biblioteca de hasta 12 espacios locales: Sistemas gravitatorios y parámetros. Carga y deshacer carga.
