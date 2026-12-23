@@ -28,3 +28,7 @@ HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corr
 - Energía cinética instantánea de la simulación (unidades arbitrarias).
 - Creación de cuerpos adaptada al zoom y capturas PNG.
 - Tema claro/oscuro independiente, con preferencia local.
+
+## Versión 4
+
+Inserción de órbitas aproximadamente circulares, energía potencial y momento lineal.
